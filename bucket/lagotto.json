@@ -1,19 +1,19 @@
 {
-    "version": "0.78.0",
+    "version": "0.79.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/spore-host/lagotto/releases/download/v0.78.0/lagotto_0.78.0_windows_amd64.tar.gz",
+            "url": "https://github.com/spore-host/lagotto/releases/download/v0.79.0/lagotto_0.79.0_windows_amd64.tar.gz",
             "bin": [
                 "lagotto.exe"
             ],
-            "hash": "33feea2bff615d75d4e7265cc3030ab38c527b89f6902a805cb5ca1edf7419de"
+            "hash": "9d6c11314ff378b40ffb95ed01bdd9c3907d029e4c6399c54271ed886b979910"
         },
         "arm64": {
-            "url": "https://github.com/spore-host/lagotto/releases/download/v0.78.0/lagotto_0.78.0_windows_arm64.tar.gz",
+            "url": "https://github.com/spore-host/lagotto/releases/download/v0.79.0/lagotto_0.79.0_windows_arm64.tar.gz",
             "bin": [
                 "lagotto.exe"
             ],
-            "hash": "4b0eb9f3d527dae2a924f69c92e1aeb387480f2418f25caf49b84ac0af0cdc6c"
+            "hash": "7437f8d025635f415cb690efd8462faf74cf0f12488ef634f9914a36eaab0725"
         }
     },
     "homepage": "https://github.com/spore-host/lagotto",
