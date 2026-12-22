@@ -1,19 +1,19 @@
 {
-    "version": "0.181.0",
+    "version": "0.182.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/spore-host/spawn/releases/download/v0.181.0/spawn_0.181.0_windows_amd64.tar.gz",
+            "url": "https://github.com/spore-host/spawn/releases/download/v0.182.0/spawn_0.182.0_windows_amd64.tar.gz",
             "bin": [
                 "spawn.exe"
             ],
-            "hash": "896ba7674e8686bc73cc623785062e704514cced2a5e3db6a6efcf38e59aa424"
+            "hash": "bc11132d880ede467e5c428083c09dcc9eef7063000702eba127537aa3ab4b94"
         },
         "arm64": {
-            "url": "https://github.com/spore-host/spawn/releases/download/v0.181.0/spawn_0.181.0_windows_arm64.tar.gz",
+            "url": "https://github.com/spore-host/spawn/releases/download/v0.182.0/spawn_0.182.0_windows_arm64.tar.gz",
             "bin": [
                 "spawn.exe"
             ],
-            "hash": "4d58d1094ef872da116100c6a64b0af86bdba1b390699430e6f12eb1b0ee921d"
+            "hash": "9d3b43da603a7aef36ec95af978b9dd787d318b2205b5f797e7d4e0baea88c60"
         }
     },
     "homepage": "https://github.com/spore-host/spawn",
