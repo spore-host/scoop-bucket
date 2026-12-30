@@ -1,19 +1,19 @@
 {
-    "version": "0.12.0",
+    "version": "0.13.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/spore-host/calque/releases/download/v0.12.0/calque_0.12.0_windows_amd64.tar.gz",
+            "url": "https://github.com/spore-host/calque/releases/download/v0.13.0/calque_0.13.0_windows_amd64.tar.gz",
             "bin": [
                 "calque.exe"
             ],
-            "hash": "923320da53d4bccd6869fc159cabe938c6d354bc2528242b8ba0ff21f760d2bc"
+            "hash": "c469f79e72fa979d7e68b5dd1e30ca3f00bd7f60fdc37fc79215e4ff3c6d2027"
         },
         "arm64": {
-            "url": "https://github.com/spore-host/calque/releases/download/v0.12.0/calque_0.12.0_windows_arm64.tar.gz",
+            "url": "https://github.com/spore-host/calque/releases/download/v0.13.0/calque_0.13.0_windows_arm64.tar.gz",
             "bin": [
                 "calque.exe"
             ],
-            "hash": "d46567595e6efce7c894cf0787479e3ced4b2de37ad12981b666ae70452c2ee2"
+            "hash": "a6b84734d347f5b7768d068dcbbcf406a6390aace5de86bf6dc7a8d37902205f"
         }
     },
     "homepage": "https://github.com/spore-host/calque",
